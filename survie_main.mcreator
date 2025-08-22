@@ -1,0 +1,173 @@
+{
+  "mod_elements": [
+    {
+      "name": "AirdropStart",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "airdrop_start",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/surviemain/procedures/AirdropStartProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Coffreressource",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffreressource",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/survie_main/loot_tables/chests/coffreressource.json"
+        ]
+      }
+    },
+    {
+      "name": "Coffrebase",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffrebase",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/survie_main/loot_tables/chests/coffrebase.json"
+        ]
+      }
+    },
+    {
+      "name": "Coffreraid",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coffreraid",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/survie_main/loot_tables/blocks/coffreraid.json"
+        ]
+      }
+    },
+    {
+      "name": "Setvar",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setvar",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/surviemain/procedures/SetvarProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Setvarairdrop",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setvarairdrop",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/surviemain/command/SetvarairdropCommand.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "armor_x",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "armor_y",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "armor_z",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "big_x",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "big_z",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "current_tick",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "small_x",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "small_z",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    },
+    {
+      "name": "airdrop_type",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "survie_main",
+    "modName": "survie_main",
+    "version": "1.0.0",
+    "author": "vince, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.surviemain"
+  },
+  "mcreatorVersion": 202400118518
+}
